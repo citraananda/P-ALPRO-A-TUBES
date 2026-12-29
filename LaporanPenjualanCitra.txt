@@ -1,0 +1,20 @@
+ -------------------------------------------------------- 
+ |          LAPORAN PENJUALAN TOKO ELEKTRONIK           | 
+ -------------------------------------------------------- 
+ | No | Nama Barang                     | Total Bayar  | 
+ -------------------------------------------------------- 
+ | 1  | Asus Vivobook 14                | Rp55.125.000 | 
+ | 2  | Xiaomi Redmi Note               | Rp39.900.000 | 
+ | 3  | Samsung Galaxy A55              | Rp35.910.000 | 
+ | 4  | Panasonic Kulkas 2 Pintu        | Rp26.600.000 | 
+ | 5  | Lenovo IdeaPad Slim             | Rp23.226.000 | 
+ | 6  | Samsung Smart TV 43             | Rp17.640.000 | 
+ | 7  | Panasonic Microwave Oven        | Rp16.934.400 | 
+ | 8  | Sharp LED TV 32 inch            | Rp15.680.000 | 
+ | 9  | Polytron Mesin Cuci Top Loading | Rp15.435.000 | 
+ | 10 | LG AC Dual Cool Eco Inverter    | Rp12.544.000 | 
+ | 11 | LG Mesin Cuci                   | Rp11.760.000 | 
+ | 12 | Samsung Microwave Oven          | Rp10.760.400 | 
+ | 13 | Sharp Kulkas 2 Pintu            | Rp7.200.000  | 
+ | 14 | Samsung AC Standard             | Rp2.500.000  | 
+ -------------------------------------------------------- 
